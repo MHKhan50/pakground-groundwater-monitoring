@@ -1,5 +1,7 @@
 # PakGround: Pakistan Groundwater Monitoring
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24229052.svg)](https://doi.org/10.5281/zenodo.24229052)
+
 **Release:** v0.2.0  
 **Repository:** `MHKhan50/pakground-groundwater-monitoring`  
 **Research focus:** Reproducible extraction and exploratory trend analysis of historical groundwater-level observations for Punjab, Pakistan.
